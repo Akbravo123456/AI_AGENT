@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+slowapi
+python-dotenv
+aiohttp
+wikipedia-api
+langchain
+langchain-core
+langchain-classic
+langchain-google-genai
+sentence-transformers
+
